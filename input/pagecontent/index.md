@@ -1,5 +1,3 @@
-# RwandaCoreIG
-
 <div class="rhie-hero">
   <div class="rhie-hero-copy">
     <span class="rhie-eyebrow">RWANDA HIE</span>
