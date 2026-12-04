@@ -67,6 +67,7 @@
     <li>Use ISO 8601 dates and date-times.</li>
     <li>Reference a registered Rwanda patient from every clinical resource.</li>
     <li>Use LOINC for observations and the appropriate terminology for diagnoses, procedures, and medications.</li>
+    <li>Return a <a href="StructureDefinition-rwanda-operation-outcome.html">Rwanda OperationOutcome</a> for validation and processing failures.</li>
   </ul>
 </div>
 
