@@ -3,7 +3,7 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: fhir.rwandacoreIG
+id: rw.fhir.core
 canonical: https://fhir.moh.gov.rw/ig/rwandacore
 name: RwandaCoreIG
 title: Rwanda HIE Implementation Guide
